@@ -1,0 +1,9 @@
+# Secretos locales (API key de TMDb)
+**/Secrets.swift
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.DS_Store
